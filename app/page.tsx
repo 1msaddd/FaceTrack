@@ -86,7 +86,7 @@ export default function Home() {
                     isProcessingStep.current = true;
                     
                     setCapturedImages(prevImgs => [...prevImgs, blob]);
-                    setRegStatus(`✅ Captured ${REG_STEPS[regStep].label}!`);
+                    setRegStatus(`Captured ${REG_STEPS[regStep].label}!`);
                     
                     setTimeout(() => {
                         setRegStep(current => current + 1);
